@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner.png" alt="browser-color-lut-privacy-kit banner" width="100%" /></p>
+
 # Browser Color Grading & Zero-Upload CIE L\*a\*b\* + 3D `.cube` LUT Kit
 
 > Client-side browser color grading engine, WebGL2 3D `.cube` LUT shader pipeline, **12 MIT-licensed cinema film `.cube` LUTs**, and an **offline interactive browser lab** — **0 bytes uploaded to any server**.
