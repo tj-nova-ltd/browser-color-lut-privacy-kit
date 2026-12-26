@@ -1,0 +1,35 @@
+{
+  "name": "@tj-nova-ltd/browser-color-lut-kit",
+  "version": "1.1.0",
+  "description": "Zero-upload browser CIE L*a*b* statistical color transfer engine, WebGL2 3D .cube LUT parser/shader, and 12 MIT-licensed cinema film LUTs.",
+  "type": "module",
+  "exports": {
+    "./lab": "./src/lab-tone-transfer.js",
+    "./webgl-lut": "./src/webgl-cube-lut.js"
+  },
+  "files": [
+    "src/",
+    "luts/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/test_js.mjs"
+  },
+  "keywords": [
+    "cie-lab",
+    "color-grading",
+    "cube-lut",
+    "3d-lut",
+    "webgl2",
+    "image-processing",
+    "privacy-first",
+    "film-emulation"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tj-nova-ltd/browser-color-lut-privacy-kit.git"
+  },
+  "homepage": "https://tj-nova-ltd.github.io/browser-color-lut-privacy-kit/"
+}
